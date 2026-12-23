@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "Lumo",
+  "short_name": "Lumo",
+  "description": "Lumo – dein 3D-Avatar für Gespräch und Gesang",
+  "lang": "de",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#09121e",
+  "theme_color": "#09121e",
+  "icons": [
+    {"src": "lumo-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+    {"src": "lumo-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
